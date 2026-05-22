@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+/* Criando variáveis de exemplo */
+:root{
+    --background: #fafafa;
+    --bordas: #ffa500;
+}
+
+a {
+    color: #3c96ed;
+    text-decoration: none;
+}
+
+body {
+    background-color: var(--background);
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+}
+
+main {
+    height: 100vh;
+
+}
+
+#container {
+    margin: 0 auto;
+    min-height: 100%;
+    width: 800px;
+    display: flex;
+    align-items: center;
+
+}
+
+.colum {
+    flex-grow: 1;
+    width: 50%;
+
+}
+
+.banner {
+    background-image: url("./assets/main-foto.png");
+    background-size: 450px;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 600px;
+    margin-bottom: 40px;
+}
+
+#login-paniel {
+    background-color: #fff;
+    border: solid 1px #e6e6e6;
+    text-align: center;
+    padding: 20px 0;
+
+}
+
+#logo-img {
+    width: 175px;
+    margin-top: 10px;
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+form input[type="text"],
+input[type="password"] {
+    background-color: #fff;
+    border: solid 1px rgb(236, 234, 234);
+    border-radius: 4px;
+    margin-top: 10px;
+    font-size: 13px;
+    width: 320px;
+    height: 40px;
+    padding: 10px;
+}
+
+form input[type="text"]::placeholder,
+input[type="password"]::placeholder {
+    color: rgb(165, 164, 164);
+}
+
+form input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: 0;
+    border: solid 1px #a1a1a1;
+}
+
+form input[type="submit"] {
+    width: 320px;
+    margin-top: 10px;
+    height: 30px;
+    border: none;
+    background-color: #3c96ed;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.infoBox {
+    background-color: #fff;
+    border: solid 1px rgb(236, 234, 234);
+
+    height: 60px;
+    margin: 10px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.infoBox a {
+    font-weight: bolder;
+    user-select: none;
+}
+
+#get-app-panel {
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+#get-app-panel #app-buttons {
+    margin-top: 10px;
+}
+
+#get-app-panel #app-buttons img {
+    height: 40px;
+    padding: 0 2px;
+}
+
+footer {
+    text-align: center;
+    height: 50px;
+
+}
+
+footer a {
+    text-transform: uppercase;
+    color: #000;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.text-small {
+    font-size: 12px;
+    font-weight: bold;
+    color: grey;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+/* cadastro */
+#cadastro {
+    margin: 0 auto;
+    min-height: 100%;
+    max-width: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.message {
+    margin: 10px 70px;
+}
+
+.message span {
+    font-weight: bold;
+    line-height: 20px;
+    font-size: 17px;
+    text-align: center;
+    color: #8e8e8e;
+}
+
+.btn-cadastro-face {
+    width: 320px;
+    margin: 10px 0;
+    height: 35px;
+    background-color: #3c96ed;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.divisor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+
+.line {
+    height: 1px;
+    background-color: #e6e6e6;
+    width: 37%;
+}
+
+.ou {
+    font-weight: bold;
+    margin: 0 2.5%;
+    color: #8e8e8e;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width:850px) {
+
+    .banner {
+        display: none;
+    }
+
+    #container {
+        width: 70%;
+    }
+
+    #login-paniel {
+        padding: 0;
+    }
+}
+
+@media (max-width:560px) {
+
+    #container {
+        width: 90%;
+    }
+
+    #cadastro {
+        width: 90%;
+    }
+
+    form input[type="text"],
+    input[type="password"],
+    form input[type="submit"] {
+        width: 85%;
+    }
+
+    .btn-cadastro-face {
+        width: 85%;
+    }
+
+    .message {
+        margin: 10px 50px;
+    }
+}
